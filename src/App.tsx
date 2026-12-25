@@ -51,6 +51,7 @@ const BadgeGlyph: React.FC<{ glyph: ExperienceItem['badges'][number]['glyph'] }>
 };
 
 const HERO_LETTERS = PORTFOLIO.heroName.split('');
+const asset = (file: string) => `${import.meta.env.BASE_URL}assets/${file}`;
 
 export function App() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
@@ -267,7 +268,7 @@ export function App() {
             }}
           >
             <img
-              src="/assets/anant-back-cut.png"
+              src={asset('anant-back-cut.png')}
               alt="Anant Sharma back portrait"
               draggable={false}
               style={{
@@ -417,7 +418,7 @@ export function App() {
         <HalfFacePeek
           sectionRef={aboutRef}
           side="right"
-          photo="/assets/anant-look-left.jpg"
+          photo={asset('anant-look-left.jpg')}
           label="ACT I · THE BUILDER"
         />
 
@@ -531,7 +532,7 @@ export function App() {
         <HalfFacePeek
           sectionRef={workRef}
           side="left"
-          photo="/assets/anant-look-right.jpg"
+          photo={asset('anant-look-right.jpg')}
           label="ACT II · THE WORK"
         />
 
@@ -690,7 +691,7 @@ export function App() {
         <HalfFacePeek
           sectionRef={expRef}
           side="right"
-          photo="/assets/anant-down.jpg"
+          photo={asset('anant-down.jpg')}
           label="ACT III · THE RECORD"
         />
 
@@ -887,7 +888,7 @@ export function App() {
             }}
           >
             <motion.img
-              src="/assets/anant-down.jpg"
+              src={asset('anant-down.jpg')}
               alt=""
               aria-hidden="true"
               draggable={false}
@@ -902,7 +903,7 @@ export function App() {
               }}
             />
             <motion.img
-              src="/assets/anant-front.jpg"
+              src={asset('anant-front.jpg')}
               alt="Anant Sharma"
               draggable={false}
               style={{
@@ -1053,7 +1054,7 @@ export function App() {
           >
             <motion.div style={{ x: gunSlideX, position: 'relative', overflow: 'hidden', borderRadius: 8 }}>
               <img
-                src="/assets/godfather-gun.png"
+                src={asset('godfather-gun.png')}
                 alt="Engraved Godfather 1911"
                 draggable={false}
                 style={{
@@ -1071,8 +1072,8 @@ export function App() {
                   inset: 0,
                   overflow: 'hidden',
                   pointerEvents: 'none',
-                  maskImage: 'url(/assets/godfather-gun.png)',
-                  WebkitMaskImage: 'url(/assets/godfather-gun.png)',
+                  maskImage: `url(${asset('godfather-gun.png')})`,
+                  WebkitMaskImage: `url(${asset('godfather-gun.png')})`,
                   maskSize: '100% 100%',
                   WebkitMaskSize: '100% 100%',
                   maskRepeat: 'no-repeat',

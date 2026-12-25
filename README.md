@@ -6,6 +6,7 @@
 
 **Godfather-inspired editorial developer portfolio featuring dual-layer X-ray typography, real studio chiaroscuro photography, scroll-driven storytelling, and an engraved Godfather 1911 finale.**
 
+[![Live Portfolio](https://img.shields.io/badge/Live%20Portfolio-Visit%20Site-c9a25e?style=for-the-badge&logo=googlechrome&logoColor=050506)](https://anantsxrma01.github.io/anant-portfolio/)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-anantsxrma01-0a090c?style=for-the-badge&logo=github&logoColor=c9a25e)](https://github.com/anantsxrma01)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Anant%20Sharma-0a090c?style=for-the-badge&logo=linkedin&logoColor=c9a25e)](https://www.linkedin.com/in/anant-sharma-9363932b4)
 [![Email](https://img.shields.io/badge/Email-annu82166%40gmail.com-0a090c?style=for-the-badge&logo=gmail&logoColor=c9a25e)](mailto:annu82166@gmail.com)
@@ -15,7 +16,7 @@
 [![Vite](https://img.shields.io/badge/Vite-6-141417?style=flat-square&logo=vite&logoColor=e5c98f)](https://vite.dev)
 [![Framer Motion](https://img.shields.io/badge/Framer%20Motion-12-141417?style=flat-square&logo=framer&logoColor=e5c98f)](https://www.framer.com/motion)
 
-[**Repository**](https://github.com/anantsxrma01/anant-portfolio) · [**Deploy on Vercel**](https://vercel.com/new/clone?repository-url=https://github.com/anantsxrma01/anant-portfolio) · [**Report an Issue**](https://github.com/anantsxrma01/anant-portfolio/issues)
+[**Live Portfolio**](https://anantsxrma01.github.io/anant-portfolio/) · [**Repository**](https://github.com/anantsxrma01/anant-portfolio) · [**Deploy on Vercel**](https://vercel.com/new/clone?repository-url=https://github.com/anantsxrma01/anant-portfolio) · [**Report an Issue**](https://github.com/anantsxrma01/anant-portfolio/issues)
 
 </div>
 
@@ -113,6 +114,7 @@ All personal content — name, tagline, role badge, projects, experience milesto
 
 ## Connect
 
+- **Live Portfolio**: [anantsxrma01.github.io/anant-portfolio](https://anantsxrma01.github.io/anant-portfolio/)
 - **GitHub**: [github.com/anantsxrma01](https://github.com/anantsxrma01)
 - **LinkedIn**: [linkedin.com/in/anant-sharma-9363932b4](https://www.linkedin.com/in/anant-sharma-9363932b4)
 - **Email**: [annu82166@gmail.com](mailto:annu82166@gmail.com)
@@ -120,6 +122,8 @@ All personal content — name, tagline, role badge, projects, experience milesto
 ---
 
 <div align="center">
+
+[**Visit Live Portfolio →**](https://anantsxrma01.github.io/anant-portfolio/)
 
 <sub>© 2026 <strong>Anant Sharma</strong> · Make an idea they can’t refuse.</sub>
 

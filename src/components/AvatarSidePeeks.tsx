@@ -4,7 +4,7 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 interface HalfFacePeekProps {
   sectionRef: React.RefObject<HTMLElement | null>;
   side: 'left' | 'right';
-  photo: '/assets/anant-look-left.jpg' | '/assets/anant-look-right.jpg' | '/assets/anant-down.jpg';
+  photo: string;
   label?: string;
 }
 
