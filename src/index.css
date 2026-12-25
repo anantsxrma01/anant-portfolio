@@ -1,0 +1,159 @@
+:root {
+  --font-serif: 'Cinzel', 'Playfair Display', Georgia, serif;
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --obsidian: #050506;
+  --velvet: #0b0a0c;
+  --charcoal: #131216;
+  --ivory: #f3ede2;
+  --gold: #c9a25e;
+  --gold-light: #e5c98f;
+  --crimson: #8b1e24;
+  --muted: rgba(243, 237, 226, 0.62);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-body);
+  background: var(--obsidian);
+  color: var(--ivory);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background: #050506;
+  color: var(--ivory);
+}
+
+button,
+a {
+  font-family: inherit;
+}
+
+/* Subtle cinema film grain overlay across the whole Godfather site */
+.film-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: radial-gradient(rgba(255, 245, 220, 0.65) 0.6px, transparent 0.6px);
+  background-size: 3px 3px;
+}
+
+/* Editorial Godfather X-Ray Typography */
+.xray-display {
+  font-family: var(--font-serif);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 0.92;
+  text-transform: uppercase;
+  user-select: none;
+}
+
+.xray-solid {
+  color: #f4eee2;
+}
+
+.xray-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.7px rgba(244, 238, 226, 0.94);
+  paint-order: stroke fill;
+}
+
+@media (max-width: 768px) {
+  .xray-outline {
+    -webkit-text-stroke: 1.15px rgba(244, 238, 226, 0.94);
+  }
+}
+
+.finale-xray-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.8px rgba(244, 238, 226, 0.95);
+  text-shadow: 0 0 22px rgba(201, 162, 94, 0.26);
+}
+
+@media (max-width: 768px) {
+  .finale-xray-outline {
+    -webkit-text-stroke: 1.2px rgba(244, 238, 226, 0.95);
+  }
+}
+
+.section-heading {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.06;
+}
+
+/* Subtle atmospheric drifting smoke wisps */
+@keyframes smokeDrift {
+  0% {
+    transform: translate3d(-4%, 4%, 0) scale(1);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translate3d(5%, -6%, 0) scale(1.12);
+    opacity: 0.36;
+  }
+  100% {
+    transform: translate3d(-4%, 4%, 0) scale(1);
+    opacity: 0.22;
+  }
+}
+
+@keyframes gentleBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+@keyframes metalSheen {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.45;
+  }
+  55% {
+    opacity: 0.1;
+  }
+  100% {
+    transform: translateX(220%) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+.metal-sheen {
+  animation: metalSheen 5.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.smoke-drift {
+  animation: smokeDrift 16s ease-in-out infinite;
+}
+
+.gentle-bounce {
+  animation: gentleBounce 2.2s ease-in-out infinite;
+}
+
+::selection {
+  background: #c9a25e;
+  color: #050506;
+}
